@@ -71,6 +71,9 @@ export const AboutPage: React.FC = () => {
                 <img 
                     src="/logo.png" 
                     alt="Kross Garage Logo" 
+                    sizes="(max-width: 768px) 280px, 400px"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full max-w-[280px] md:max-w-[400px] h-auto object-contain drop-shadow-[0_0_30px_rgba(147,51,234,0.2)]"
                     onError={(e) => {
                         e.currentTarget.onerror = null; 

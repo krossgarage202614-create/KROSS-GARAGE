@@ -24,6 +24,8 @@ export const ImageWithFallback: React.FC<ImageWithFallbackProps> = ({ src, alt, 
       alt={alt}
       className={className}
       onError={() => setHasError(true)}
+      loading="lazy"
+      decoding="async"
       {...props}
     />
   );
